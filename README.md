@@ -465,19 +465,27 @@ The application is designed to work across:
 
 Bootstrap 5 responsive components and custom CSS are used to provide a consistent experience across different screen sizes.
 
-📸 Screenshots
+## 📸 Screenshots
 
-Screenshots can be added to the screenshots/ directory.
+### Dashboard
 
-Dashboard
+![Library Management System Dashboard](screenshots/dashboard.png)
 
-Book Management
+### Book Management
 
-Student Management
+![Book Management](screenshots/manage-book.png)
 
-Loan Management
+### Loan Management
 
-Subscription Management
+![Loan Management](screenshots/manage-loan.png)
+
+### Student Management
+
+![Student Management](screenshots/manage-student.png)
+
+### Subscription History
+
+![Subscription History](screenshots/subscription-history.png)
 
 📈 Future Improvements
 
