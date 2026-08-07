@@ -485,7 +485,7 @@ Bootstrap 5 responsive components and custom CSS are used to provide a consisten
 
 ### Subscription History
 
-![Subscription History](screenshots/subscription-history.png)
+![Subscription History](screenshots/subscriptionhistory.png)
 
 📈 Future Improvements
 
