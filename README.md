@@ -1,237 +1,527 @@
-# Library Management System (PHP + MySQL)
+# 📚 Library Management System
 
-A responsive, database-driven Library Management System built with PHP, MySQL, Bootstrap 5, HTML5, CSS3 and JavaScript.
+A responsive, database-driven **Library Management System** built with PHP, MySQL, Bootstrap 5, HTML5, CSS3 and JavaScript.
 
-## Features
+The system provides a centralized Admin dashboard for managing books, categories, students, book loans, returns, overdue books, subscriptions and library statistics.
 
-- Admin authentication with secure password hashing
-- Session-based access control
+🌐 **Live Demo:** https://library-management.freedev.app/
+
+---
+
+## 📌 Project Overview
+
+The Library Management System is a full-stack web application developed to manage the day-to-day operations of a library through a centralized Admin dashboard.
+
+The project demonstrates practical implementation of:
+
+- PHP backend development
+- MySQL database management
+- CRUD operations
+- Relational database design
+- Authentication and session management
+- Server-side validation
+- Prepared SQL statements
+- Business logic
+- Loan and return workflows
+- Subscription management
+- Dashboard statistics
+- Responsive UI
+- Git and GitHub
+- Live PHP/MySQL deployment
+
+---
+
+## ✨ Features
+
+### 🔐 Authentication & Security
+
+- Admin login and logout
+- Secure password hashing using `password_hash()`
+- Password verification using `password_verify()`
+- Session-based authentication
+- Session ID regeneration after login
+- Protected Admin pages
+- Login-page access control
 - Admin profile management
-- Update admin name and email
-- Change password from the Admin Profile using the current password
-- Book management: add, edit, delete and status management
-- Category-based book organization
-- Student management
-- Book issue and return management
-- Overdue loan tracking
-- Subscription plans and purchase history
-- Dashboard statistics and recent activity
-- Responsive Bootstrap UI
-- Reusable alerts, navigation and database/model structure
+- Update Admin name and email
+- Change password with current-password verification
+- Server-side validation
+- Prepared SQL statements
+- Output escaping using `htmlspecialchars()`
 
-> **Authentication scope:** This project uses a single Admin account. Email-based "Forgot Password" / password-reset functionality is intentionally not included. If the Admin forgets the password, reset it through a controlled database/admin maintenance process using a password generated with `password_hash()`.
+> **Authentication Scope:**  
+> This version uses a single Admin account. Email-based Forgot Password / password-reset functionality is intentionally not included.
 
-## Technology Stack
+---
 
-- PHP 8+
-- MySQL / MariaDB
-- Bootstrap 5
-- HTML5 / CSS3
-- Vanilla JavaScript / jQuery for DataTables
-- Font Awesome
-- XAMPP for local development
+### 📚 Book Management
 
-## Project Structure
+- Add new books
+- Edit existing books
+- Delete books
+- ISBN management
+- Duplicate ISBN validation
+- Author management
+- Publisher management
+- Category-based organization
+- Quantity management
+- Shelf location
+- Publication year
+- Book status management
+- Book availability tracking
+
+---
+
+### 🗂️ Category Management
+
+- Organize books by category
+- Assign categories to books
+- Manage category-based book organization
+
+---
+
+### 👨‍🎓 Student Management
+
+- Add students
+- Edit student information
+- Delete students
+- Gender management
+- Address management
+- Student status
+- Student record management
+- Server-side form validation
+
+---
+
+### 🔄 Book Loan Management
+
+- Issue books to students
+- Track issued books
+- Track loan dates
+- Track due dates
+- Return books
+- Automatically update book availability
+- Prevent invalid book issuing
+- Prevent invalid returns
+- Loan status management
+
+---
+
+### ⏰ Overdue Management
+
+- Identify overdue loans
+- Display overdue books
+- Track due dates
+- Handle overdue status
+- Fine-related business logic
+
+---
+
+### 💳 Subscription Management
+
+- Create membership plans
+- Manage membership plans
+- Purchase subscriptions
+- Track purchase history
+- Active subscription tracking
+- Membership revenue tracking
+
+---
+
+### 📊 Admin Dashboard
+
+The dashboard provides an overview of the library with:
+
+- Total Books
+- Total Students
+- Books Issued
+- Overdue Books
+- Active Subscriptions
+- Membership Revenue
+- Recent Students
+- Recent Loans
+- Recent Subscriptions
+
+---
+
+### 🎨 Responsive UI
+
+- Responsive Bootstrap 5 interface
+- Mobile-friendly layout
+- Responsive navigation
+- Dashboard cards
+- Responsive tables
+- Reusable alerts
+- Consistent navigation components
+- Clean Admin dashboard design
+
+---
+
+# 🛠️ Technology Stack
+
+| Technology | Usage |
+|---|---|
+| PHP 8+ | Backend development |
+| MySQL / MariaDB | Database |
+| HTML5 | Page structure |
+| CSS3 | Styling |
+| Bootstrap 5 | Responsive UI |
+| JavaScript | Client-side interactions |
+| jQuery | DataTables integration |
+| DataTables | Table searching and sorting |
+| Font Awesome | Icons |
+| XAMPP | Local development |
+| Git | Version control |
+| GitHub | Source code hosting |
+| InfinityFree | Live deployment |
+
+---
+
+# 🏗️ Project Structure
 
 ```text
 library-management-system/
+│
 ├── assets/
 │   ├── css/
 │   ├── image/
 │   └── js/
+│
 ├── auth/
 │   ├── auth_check.php
 │   ├── login.php
 │   ├── logout.php
 │   └── profile.php
+│
 ├── books/
+│   ├── add-book.php
+│   ├── edit-book.php
+│   ├── manage-book.php
+│   └── ...
+│
 ├── students/
+│   ├── add-student.php
+│   ├── edit-student.php
+│   ├── manage-student.php
+│   └── ...
+│
 ├── loans/
+│   ├── issue-book.php
+│   ├── manage-loans.php
+│   ├── return-book.php
+│   └── ...
+│
 ├── subscriptions/
+│   ├── plans/
+│   ├── purchases/
+│   └── ...
+│
 ├── models/
+│   ├── book.php
+│   ├── student.php
+│   ├── loan.php
+│   └── ...
+│
 ├── config/
+│   ├── config.php
+│   └── database.php
+│
 ├── include/
+│   ├── header.php
+│   ├── sidebar.php
+│   ├── topbar.php
+│   ├── footer.php
+│   └── alerts.php
+│
 ├── database/
+│   └── lms_db.sql
+│
 ├── dashboard.php
-└── index.php
-```
+├── index.php
+├── .gitignore
+└── README.md
+🗄️ Database
 
-## Local Setup (XAMPP)
+The application uses a relational MySQL database to manage library data.
 
-1. Install and start **Apache** and **MySQL** in XAMPP.
-2. Copy the project into:
+The database contains tables for areas such as:
 
-```text
+Users
+Books
+Categories
+Students
+Loans
+Subscription Plans
+Subscription Purchases
+
+The database SQL file is available at:
+
+database/lms_db.sql
+
+It can be imported into MySQL/phpMyAdmin during local setup.
+
+🔐 Authentication Flow
+
+The application uses a session-based Admin authentication workflow.
+
+Admin
+  │
+  ▼
+Login
+  │
+  ├── Invalid credentials
+  │        ↓
+  │      Error
+  │
+  └── Valid credentials
+           ↓
+    session_regenerate_id()
+           ↓
+        Dashboard
+           │
+           ▼
+     Protected Pages
+Password Security
+
+Passwords are stored using:
+
+password_hash()
+
+Passwords are verified using:
+
+password_verify()
+
+Protected pages check the Admin authentication state before allowing access.
+
+🔄 Loan & Return Workflow
+
+The loan module implements the main library business logic.
+
+Select Student
+      ↓
+Select Book
+      ↓
+Check Availability
+      ↓
+Create Loan
+      ↓
+Decrease Available Quantity
+      ↓
+Book Issued
+      ↓
+   ┌───────────────┐
+   │               │
+   ▼               ▼
+Returned        Overdue
+   │               │
+   ▼               ▼
+Increase       Overdue /
+Quantity       Fine Handling
+   │
+   ▼
+Loan → Returned
+
+This workflow demonstrates database updates across related records rather than simple CRUD operations.
+
+📊 Dashboard
+
+The Admin dashboard provides real-time library statistics and recent activity.
+
+Statistics
+Total Books
+Total Students
+Books Issued
+Overdue Books
+Active Subscriptions
+Membership Revenue
+Recent Activity
+New Students
+Recent Loans
+Recent Subscriptions
+🚀 Local Installation
+1. Clone the Repository
+git clone https://github.com/rohit-raut8082/library-management-system.git
+
+Or download the repository as a ZIP file.
+
+2. Move the Project to XAMPP
+
+Copy the project into:
+
 C:\xampp\htdocs\Projects\library-management-system
-```
+3. Start XAMPP
 
-3. Create a MySQL database named:
+Open XAMPP Control Panel and start:
 
-```text
+Apache
+MySQL
+4. Create the Database
+
+Open:
+
+http://localhost/phpmyadmin
+
+Create a database named:
+
 lms_db
-```
+5. Import the Database
 
-4. Import your complete LMS database export containing the project tables (`books`, `categories`, `students`, `loans`, subscriptions, etc.).
-5. Run `database/auth_migration.sql` if the `users` table is not already present.
-6. Create the first Admin account using a secure password hash. Do **not** keep a public admin-creation/setup script on the server.
+Select the lms_db database and import:
 
-Example PHP command for generating a password hash:
+database/lms_db.sql
+6. Configure the Database
 
-```php
-password_hash('YOUR_STRONG_PASSWORD', PASSWORD_DEFAULT);
-```
+Open:
 
-Insert the generated hash into the `users.password` column.
+config/config.php
 
-7. Verify `config/config.php` matches your local database settings.
-8. Open:
+For local development, use your local MySQL configuration:
 
-```text
+define("SERVER_NAME", "localhost");
+define("USER_NAME", "root");
+define("PASSWORD", "");
+define("DATABASE", "lms_db");
+7. Configure the Base URL
+
+For the default XAMPP setup:
+
+define(
+    "BASE_URL",
+    "http://localhost/projects/library-management-system/"
+);
+8. Create the Admin Account
+
+Create the Admin account using a secure password hash.
+
+Example:
+
+password_hash(
+    'YOUR_STRONG_PASSWORD',
+    PASSWORD_DEFAULT
+);
+
+Store only the generated hash in the users.password column.
+
+Never store plain-text passwords.
+
+9. Open the Application
 http://localhost/projects/library-management-system/
-```
+🌐 Live Deployment
 
-The root URL redirects to the appropriate page based on authentication state.
+The application has been deployed to a live PHP/MySQL hosting environment.
 
-## Authentication
+Live Website
 
-The project uses:
+👉 https://library-management.freedev.app/
 
-- `password_hash()` for storing passwords
-- `password_verify()` for login verification
-- PHP sessions for authentication state
-- `session_regenerate_id(true)` after successful login
-- `requireLogin()` to protect admin pages
-- `isLoggedIn()` to check authentication state
-- `redirectIfLoggedIn()` to prevent logged-in users from returning to the login page
-- Admin Profile > Change Password for password changes
+The deployed application includes:
 
-### Admin profile
+PHP application
+MySQL database
+Admin authentication
+Book management
+Student management
+Loan management
+Return management
+Overdue handling
+Subscription management
+Responsive dashboard
 
-The Admin can open **My Profile** from the top-right account menu and:
+Production database credentials are not included in this repository.
 
-- Update name
-- Update email
-- Change password after verifying the current password
+🔒 Security Practices
 
-### Password recovery
+The project implements several security practices:
 
-Email-based password reset is **not part of this version**. This keeps the authentication system simple and appropriate for a single-admin LMS project.
+Password hashing with password_hash()
+Password verification with password_verify()
+Session-based authentication
+Session ID regeneration
+Protected Admin pages
+Prepared SQL statements
+Server-side validation
+HTML output escaping
+Controlled Admin account creation
+Production credentials excluded from GitHub
+Future Security Improvements
 
-If the Admin is locked out, generate a new password hash in a controlled environment:
+For a larger production system, the following could be added:
 
-```php
-password_hash('YOUR_NEW_STRONG_PASSWORD', PASSWORD_DEFAULT);
-```
+CSRF protection
+Login rate limiting
+Secure session cookie configuration
+Security headers
+Centralized error logging
+Automated database backups
+Least-privilege database credentials
+📱 Responsive Design
 
-Then update the `users.password` field in the database with the generated hash. Never store a plain-text password in the database.
+The application is designed to work across:
 
-## Database
+💻 Desktop
+💻 Laptop
+📱 Mobile
+📲 Tablet
 
-The project archive does not include the complete production database export. Export the actual database from phpMyAdmin after final testing and import that export on the hosting server.
+Bootstrap 5 responsive components and custom CSS are used to provide a consistent experience across different screen sizes.
 
-The file:
+📸 Screenshots
 
-```text
-database/auth_migration.sql
-```
+Screenshots can be added to the screenshots/ directory.
 
-contains only the authentication `users` table definition needed when that table does not already exist.
+Dashboard
 
-## Production Deployment Checklist
+Book Management
 
-### 1. Upload files
+Student Management
 
-Upload the project to your hosting account's web root or configured application directory.
+Loan Management
 
-### 2. Create the database
+Subscription Management
 
-Create a MySQL/MariaDB database and import your complete local LMS database export.
+📈 Future Improvements
 
-### 3. Update `config/config.php`
+Possible future enhancements include:
 
-Replace the local database credentials with the credentials supplied by your hosting provider:
+Student login portal
+Multiple Admin/Librarian roles
+Email notifications
+Email-based password reset
+Book cover image upload
+Advanced reports
+PDF report generation
+Fine payment integration
+REST API
+Automated database backups
+Advanced search and filtering
+CSRF protection
+Role-based authorization
+🎯 Key Learning Outcomes
 
-```php
-define("BASE_URL", "https://your-domain.com/");
-define("SERVER_NAME", "YOUR_DB_HOST");
-define("USER_NAME", "YOUR_DB_USER");
-define("PASSWORD", "YOUR_DB_PASSWORD");
-define("DATABASE", "YOUR_DB_NAME");
-```
+Through this project, I practiced:
 
-Do not commit real production credentials to GitHub.
+PHP backend development
+MySQL database design
+CRUD operations
+SQL queries
+Relational database relationships
+Prepared statements
+Form validation
+Authentication
+Session management
+Password hashing
+Authorization
+Business logic
+Error handling
+Responsive UI development
+Git and GitHub
+PHP/MySQL deployment
+👨‍💻 Author
+Rohit Raut
 
-### 4. Enable HTTPS
+Final-year Computer Science student focused on PHP Full-Stack Development.
 
-Deploy the application behind HTTPS and force HTTPS using your hosting control panel/web server configuration.
+Technologies
+PHP • MySQL • JavaScript • HTML5 • CSS3 • Bootstrap • Git • GitHub
 
-### 5. Create the Admin account
-
-Create the Admin account using a controlled process and a password generated with:
-
-```php
-password_hash('YOUR_STRONG_PASSWORD', PASSWORD_DEFAULT);
-```
-
-Do not leave a public `create-admin.php` or similar setup script on the server.
-
-### 6. Test authentication
-
-Test:
-
-- Correct login
-- Wrong email/password
-- Inactive account
-- Logout
-- Direct access to protected pages while logged out
-- Redirect when an already logged-in Admin opens the login page
-- Profile update
-- Change password
-- Login with the changed password
-
-### 7. Test all LMS modules
-
-Test:
-
-- Dashboard
-- Books CRUD and status
-- Categories
-- Students CRUD
-- Issue loan
-- Return loan
-- Overdue handling
-- Subscription plans
-- Purchase history
-- Alerts
-- Responsive layouts on desktop and mobile
-
-## Production Security Notes
-
-The current project is suitable as a portfolio/learning LMS with a single Admin account.
-
-For a public production system, consider adding as a later hardening phase:
-
-- CSRF protection for state-changing forms
-- Secure session cookie configuration
-- Login rate limiting
-- Security headers
-- Server-side error logging
-- Regular database backups
-- Least-privilege database credentials
-
-## Deployment Reminder
-
-Before going live:
-
-- Remove development/debug output
-- Use production database credentials
-- Enable HTTPS
-- Change the default Admin password
-- Remove temporary setup scripts
-- Back up the database
-- Verify file permissions
-- Test login/logout and every major LMS workflow
-
-## Author
-
-Library Management System project built as a PHP/MySQL full-stack learning and portfolio project.
+⭐ If you find this project useful, consider giving the repository a star.
