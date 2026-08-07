@@ -464,6 +464,7 @@ The application is designed to work across:
 📲 Tablet
 
 Bootstrap 5 responsive components and custom CSS are used to provide a consistent experience across different screen sizes.
+```
 
 ## 📸 Screenshots
 
@@ -486,6 +487,7 @@ Bootstrap 5 responsive components and custom CSS are used to provide a consisten
 ### Subscription History
 
 ![Subscription History](screenshots/subscriptionhistory.png)
+
 
 📈 Future Improvements
 
