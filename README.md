@@ -6,6 +6,15 @@ The system provides a centralized Admin dashboard for managing books, categories
 
 🌐 **Live Demo:** https://library-management.freedev.app/
 
+### 🔐 Demo Login
+
+Recruiters and portfolio reviewers can use the following demo account:
+
+**Email:** `demo@library.com`  
+**Password:** `Demo@12345`
+
+> This is a demo Admin account created for testing the application.
+
 ---
 
 ## 📌 Project Overview
