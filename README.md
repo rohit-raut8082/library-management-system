@@ -489,49 +489,51 @@ Bootstrap 5 responsive components and custom CSS are used to provide a consisten
 ![Subscription History](screenshots/subscriptionhistory.png)
 
 
-📈 Future Improvements
+## 📈 Future Improvements
 
 Possible future enhancements include:
 
-Student login portal
-Multiple Admin/Librarian roles
-Email notifications
-Email-based password reset
-Book cover image upload
-Advanced reports
-PDF report generation
-Fine payment integration
-REST API
-Automated database backups
-Advanced search and filtering
-CSRF protection
-Role-based authorization
-🎯 Key Learning Outcomes
+- Student login portal
+- Multiple Admin/Librarian roles
+- Email notifications
+- Email-based password reset
+- Book cover image upload
+- Advanced reports
+- PDF report generation
+- Fine payment integration
+- REST API
+- Automated database backups
+- Advanced search and filtering
+- CSRF protection
+- Role-based authorization
+
+## 🎯 Key Learning Outcomes
 
 Through this project, I practiced:
 
-PHP backend development
-MySQL database design
-CRUD operations
-SQL queries
-Relational database relationships
-Prepared statements
-Form validation
-Authentication
-Session management
-Password hashing
-Authorization
-Business logic
-Error handling
-Responsive UI development
-Git and GitHub
-PHP/MySQL deployment
-👨‍💻 Author
-Rohit Raut
+- PHP backend development
+- MySQL database design
+- CRUD operations
+- SQL queries
+- Relational database relationships
+- Prepared statements
+- Form validation
+- Authentication
+- Session management
+- Password hashing
+- Authorization
+- Business logic
+- Error handling
+- Responsive UI development
+- Git and GitHub
+- PHP/MySQL deployment
+
+## 👨‍💻 Author
+
+**Rohit Raut**
 
 Final-year Computer Science student focused on PHP Full-Stack Development.
 
-Technologies
-PHP • MySQL • JavaScript • HTML5 • CSS3 • Bootstrap • Git • GitHub
+**Technologies:** PHP • MySQL • JavaScript • HTML5 • CSS3 • Bootstrap • Git • GitHub
 
 ⭐ If you find this project useful, consider giving the repository a star.
